@@ -10,7 +10,7 @@ from google import genai
 from google.genai import errors, types
 
 # ---------- config ----------
-APP_TITLE = "Chronicle"
+APP_TITLE = "Irminsul"
 MODELS = ["gemini-3.5-flash-lite"]  # first is preferred, the rest are fallbacks
 RETRYABLE = {429, 500, 503}
 NOTEBOOK_FILE = Path("notebook.json")
@@ -32,12 +32,12 @@ MODES = {
 }
 STARTERS = [
     "What caused the French Revolution?",
-    "Timeline of the Roman Republic",
+    "Timeline of the Spanish Colonization in the Philippines",
     "Compare Napoleon and Alexander the Great",
-    "Who was Marie Curie?",
+    "Who was Dr Jose Rizal?",
 ]
 BASE_SYSTEM = (
-    "You are Chronicle, a history tutor. Always state dates and places when relevant. "
+    "You are Irminsul, a history tutor. Always state dates and places when relevant. "
     "If you are unsure of a date or fact, say so rather than guessing. "
     "Where historians disagree, present the main interpretations. "
     "End every answer with 2 or 3 reputable sources the student can check, such as "
