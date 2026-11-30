@@ -4,8 +4,8 @@ import streamlit as st
 from google import genai
 from google.genai import types, errors
 
-st.set_page_config(page_title="Geo's RhonaAI", page_icon="🤖")
-st.title("🤖 Geo's RhonaAI")
+st.set_page_config(page_title="My RhonaAI", page_icon="🤖")
+st.title("🤖 MyRhonaAI")
 
 SYSTEM_PROMPT = "You are a helpful and friendly chatbot assistant."
 
